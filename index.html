@@ -1,0 +1,16 @@
+
+// Duration: 4.5s
+const DURATION = 4500;
+
+let currentProgress = 0;
+let targetProgress = 0;
+let startTime = performance.now();
+let lastFrameTime = performance.now();
+let animationId = null;
+let isRunning = false;
+
+// every dodge makes YES bigger
+yes.style.transform = `scale(${1 + count * .08})`;
+
+yes.addEventListener("mouseover", runAway);
+yes.addEventListener("click", sayYes);
